@@ -1,0 +1,8 @@
+def reverse_palindrome(n,k):
+    for i in range(1,k+1):
+        reverse=int(str(n)[::-1])
+        n=n+reverse
+        if str(n)==str(n)[::-1]:
+            return[i,n]
+    return[-1,-1]
+print(reverse_palindrome(56,10))
